@@ -1,0 +1,187 @@
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf3fc, #dce9f7);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Cartão principal */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 460px;
+    padding: 40px 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(31, 67, 105, 0.12);
+}
+
+/* Título e descrição */
+h1 {
+    text-align: center;
+    color: #173c63;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.descricao {
+    text-align: center;
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #344b63;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d5e0ec;
+    border-radius: 9px;
+    font-size: 16px;
+    color: #263b50;
+    background: #f8fafc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #347fc1;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(52, 127, 193, 0.12);
+}
+
+/* Botão de busca */
+button {
+    width: 100%;
+    padding: 15px;
+    background: #286da8;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #1c568a;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(40, 109, 168, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    background: #9aabba;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Mensagens */
+#mensagem {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+.erro {
+    color: #d93025;
+}
+
+.info {
+    color: #2878c7;
+}
+
+/* Resultado da consulta */
+#resultado {
+    margin-top: 28px;
+    padding: 24px;
+    background: #edf5fc;
+    border: 1px solid #d9e9f7;
+    border-radius: 12px;
+    animation: aparecer 0.4s ease;
+}
+
+#resultado h2 {
+    color: #204e78;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+#resultado p {
+    color: #52677c;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+#resultado p:last-child {
+    margin-bottom: 0;
+}
+
+#resultado span {
+    color: #243c55;
+    font-weight: bold;
+}
+
+/* Esconder o resultado */
+.oculto {
+    display: none;
+}
+
+/* Animação do resultado */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ajustes para celulares */
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #resultado {
+        padding: 18px;
+    }
+}
